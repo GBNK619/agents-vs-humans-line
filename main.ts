@@ -1,3 +1,7 @@
+// Writes a one-sentence take on who ships better everyday apps by the
+// end of 2027 — AI agents or humans — to entry.txt for the make.fun bounty.
+// The idea: shipping quality comes less from the first flash of an idea
+// and more from the willingness to keep polishing, revision after revision.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
